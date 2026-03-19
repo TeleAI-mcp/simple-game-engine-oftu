@@ -1,2 +1,3 @@
-# simple-game-engine-oftu
-A game engine project for modern development workflows
+# Simple Game Engine Oftu
+
+A game engine project for modern development workflows.
